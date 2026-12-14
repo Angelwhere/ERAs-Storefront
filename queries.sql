@@ -7,4 +7,4 @@ SELECT `price` FROM `products` ORDER BY `name`;
 --What are your three cheapest products?
 SELECT `price` FROM `products` WHERE `price` < 15;
 --What is the most expensive product in one category?
-SELECT `name`, `price` FROM `products` WHERE `category_id` = 1 ORDER BY `price` DESC LIMIT 1;
+SELECT `name`, `price` FROM `products` WHERE `category_id` = 1 ORDER BY `price` DESC LIMIT 3;
