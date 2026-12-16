@@ -1,12 +1,24 @@
-<script> let {data}  = $props();  </script>
 
-<h1>Browse</h1>
+<script> 
+import ProductCard from '#lib/ProductCard.svelte';
+
+let {data}  = $props();  
+</script>
+
+
 
 <p> We have {data.products.length} products.</p>
 
-<pre>{JSON.stringify(data.products, null, 2)}</pre>
 
-<p>
-    {data.products[0].name}:
-    ${data.products[0].price}
-</p>
+{#if data.products.length === 0}
+<p> No products here! Check back later</p>
+{:else}
+
+<div class="grid gap-4">
+{#each data.products as product}
+    <ProductCard {product} />
+{/each}
+
+</div>
+
+{/if}
