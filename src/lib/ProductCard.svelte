@@ -1,5 +1,3 @@
-<h2>{product.name}</h2>
-
 <script>
     let { product } = $props();
 </script>

@@ -1,3 +1,6 @@
+@import '@fontsource/bebas-neue';
+@import '@fontsource-variable/fraunces';
+
 @import 'tailwindcss';
 @plugin "daisyui";
 
@@ -35,3 +38,9 @@
   --depth: 0;
   --noise: 0;
 }
+
+@theme{
+  --font-sans: 'Fraunces Variable', serif;
+  --font-heading: 'Bebas Neue', sans-serif; ;
+}
+h1,h2,h3, .font-pixel {font-family: var(--font-heading); letter-spacing: 0.02em;}
